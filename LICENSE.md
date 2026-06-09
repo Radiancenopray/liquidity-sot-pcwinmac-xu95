@@ -1,4 +1,4 @@
-# 
+# الأفضل liquidity sniper bot إضافات لـ Mac OS | آمن liquidity sniper bot إضافات لـ PC Windows. مع تغذيات في الوقت الفعلي و التحقق من العقد — مُحسَّن لأقصى أداء على جميع المنصات.
 
 
 
